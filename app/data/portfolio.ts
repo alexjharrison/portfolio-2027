@@ -35,6 +35,19 @@ export const projects: ProjectEntry[] = []
 
 export const experiments: ExperimentEntry[] = []
 
-export const skillGroups: SkillGroupData[] = []
+export const skillGroups: SkillGroupData[] = [
+  {
+    category: 'Languages & Frameworks',
+    skills: ['TypeScript', 'Vue/Nuxt', 'React', 'Node.js/Express', 'Python', 'C#', 'Laravel'],
+  },
+  {
+    category: 'API & Build',
+    skills: ['GraphQL', 'Vite', 'SCSS'],
+  },
+  {
+    category: 'Infra & Tools',
+    skills: ['Docker', 'GitHub Actions', 'PostgreSQL', 'SQL Server'],
+  },
+]
 
 export const interests: InterestEntry[] = []
