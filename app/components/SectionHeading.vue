@@ -7,7 +7,7 @@ defineProps<{
 
 <template>
   <div class="py-8">
-    <h2 class="text-2xl font-bold">{{ title }}</h2>
-    <p v-if="subtitle" class="mt-1 text-sm opacity-70">{{ subtitle }}</p>
+    <h2 class="text-2xl font-bold text-highlighted">{{ title }}</h2>
+    <p v-if="subtitle" class="mt-1 text-base text-muted">{{ subtitle }}</p>
   </div>
 </template>

@@ -16,7 +16,7 @@ Work is split into **Phases 1–8** below. Each phase is designed to fit in one 
 
 - [x] Phase 1 — Scaffold: stubs, app shell, resume asset
 - [x] Phase 2 — Style Guide (single source of styling)
-- [ ] Phase 3 — SiteNav + Hero (`#home`)
+- [x] Phase 3 — SiteNav + Hero (`#home`)
 - [ ] Phase 4 — About (`#about`) + Skills (`#skills`)
 - [ ] Phase 5 — Work Experience (`#experience`)
 - [ ] Phase 6 — Personal Projects (`#projects`) + Interests (`#interests`)
