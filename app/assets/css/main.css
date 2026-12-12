@@ -1,0 +1,94 @@
+/* ==========================================================================
+   Style guide — single source of styling for alex-portfolio-2027
+   --------------------------------------------------------------------------
+   All design tokens live here. Components must consume these tokens and the
+   Nuxt UI semantic utilities (bg-default, text-muted, border-muted, ...) —
+   never hard-coded hex values, one-off font sizes, or ad-hoc spacing.
+   See "Style guide rules" in PLAN.md for the canonical conventions.
+   ========================================================================== */
+
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* --------------------------------------------------------------------------
+   Design tokens — Tailwind @theme (generates utilities + CSS variables)
+   -------------------------------------------------------------------------- */
+
+@theme {
+  /* Font families: system stacks only (no webfont downloads). */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas,
+    "Liberation Mono", monospace;
+
+  /* Type scale — the ONLY font sizes components may use. */
+  --text-xs: 0.75rem;   /* 12px — labels, meta */
+  --text-sm: 0.875rem;  /* 14px — secondary text, badges */
+  --text-base: 1rem;    /* 16px — body copy */
+  --text-lg: 1.125rem;  /* 18px — lead paragraphs, card titles */
+  --text-xl: 1.25rem;   /* 20px — subheadings */
+  --text-2xl: 1.5rem;   /* 24px — section headings */
+  --text-3xl: 1.875rem; /* 30px — hero title (mobile) */
+  --text-4xl: 2.25rem;  /* 36px — hero title (desktop) */
+
+  /* Spacing scale for section rhythm (multiples of the base unit). */
+  --spacing-section-gap: 6rem;   /* vertical gap between sections */
+}
+
+/* --------------------------------------------------------------------------
+   Design tokens — CSS custom properties consumed by primitives & Nuxt UI
+   -------------------------------------------------------------------------- */
+
+:root {
+  /* Layout */
+  --content-width: 64rem;      /* max content width (≈ Tailwind max-w-5xl) */
+  --gutter: 1rem;              /* horizontal page padding */
+  --nav-height: 4rem;          /* sticky SiteNav height (Phase 3) */
+  --section-gap: var(--spacing-section-gap);
+
+  /* Nuxt UI overrides — radius applies to every themed component. */
+  --ui-radius: 0.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Base styles — tied to tokens, nothing ad-hoc
+   -------------------------------------------------------------------------- */
+
+@layer base {
+  html {
+    scroll-behavior: smooth; /* anchor navigation (Phase 3) */
+  }
+
+  body {
+    background-color: var(--ui-bg);
+    color: var(--ui-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Shared layout primitives — the ONLY containers/sections components use
+   -------------------------------------------------------------------------- */
+
+@layer components {
+  /* Page-width container: max content width + horizontal gutter. */
+  .site-container {
+    max-width: var(--content-width);
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  /* A page section: vertical rhythm + scroll offset so anchor links never
+     hide headings under the sticky nav (Phase 3). */
+  .site-section {
+    scroll-margin-top: calc(var(--nav-height) + var(--gutter));
+    padding-block: calc(var(--section-gap) / 2);
+  }
+
+  /* First/last section rhythm adjustments so the page doesn't start/end with
+     half a gap. */
+  .site-section:first-of-type {
+    padding-top: calc(var(--section-gap) / 4);
+  }
+}

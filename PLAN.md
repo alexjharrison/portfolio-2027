@@ -15,7 +15,7 @@ Work is split into **Phases 1–8** below. Each phase is designed to fit in one 
 ### Progress tracker
 
 - [x] Phase 1 — Scaffold: stubs, app shell, resume asset
-- [ ] Phase 2 — Style Guide (single source of styling)
+- [x] Phase 2 — Style Guide (single source of styling)
 - [ ] Phase 3 — SiteNav + Hero (`#home`)
 - [ ] Phase 4 — About (`#about`) + Skills (`#skills`)
 - [ ] Phase 5 — Work Experience (`#experience`)
@@ -158,7 +158,60 @@ Optional polish if context allows: spacing/responsive pass, Nuxt UI theming defa
 
 ## Style guide rules
 
-*(To be filled in during Phase 2 — this section is the canonical reference all later phases must adhere to: token names, theme configuration, and layout primitives.)*
+Established in Phase 2. **Canonical reference — every later phase must adhere to these.**
+
+### Where styling lives
+
+- `app/assets/css/main.css` (imported once via `css:` in `nuxt.config.ts`) is the single source of styling: tokens, base styles, layout primitives.
+- Nuxt UI theme config lives in `app/app.config.ts` (`ui.colors`).
+- **Rule:** components consume tokens/semantic utilities only — never hard-coded hex values, one-off font sizes, or ad-hoc spacing. No raw Tailwind palette colors (e.g. `text-gray-500`) anywhere.
+
+### Theme configuration (`app/app.config.ts`)
+
+- `ui.colors.primary: 'emerald'` — brand accent for CTAs, links, active states (light #10b981 / dark #34d399).
+- `ui.colors.neutral: 'zinc'` — text, borders, backgrounds, chrome.
+- Other semantic colors (success/info/warning/error/secondary) keep Nuxt UI defaults.
+- No dark-mode toggle; Nuxt UI follows the system color scheme automatically.
+
+### Design tokens (`main.css`)
+
+**Fonts** (`@theme`, system stacks only — no webfonts):
+- `--font-sans`: ui-sans-serif / system-ui stack (everything).
+- `--font-mono`: ui-monospace stack (code/tech notes).
+
+**Type scale** — the ONLY font sizes components may use: `text-xs` (12px, meta), `text-sm` (14px, secondary/badges), `text-base` (16px, body), `text-lg` (18px, lead/card titles), `text-xl` (20px, subheadings), `text-2xl` (24px, section headings), `text-3xl`/`text-4xl` (hero title mobile/desktop).
+
+**Layout custom properties** (`:root`):
+- `--content-width: 64rem` — max content width.
+- `--gutter: 1rem` — horizontal page padding.
+- `--nav-height: 4rem` — sticky SiteNav height (used by Phase 3).
+- `--section-gap: 6rem` (`--spacing-section-gap` in `@theme`) — vertical rhythm between sections.
+
+**Nuxt UI overrides:**
+- `--ui-radius: 0.5rem` — border radius for all themed components.
+
+### Semantic utilities (use these, not palette colors)
+
+- Text: `text-default`, `text-muted`, `text-toned`, `text-dimmed`, `text-highlighted`, `text-inverted`.
+- Backgrounds: `bg-default`, `bg-muted`, `bg-elevated` (cards), `bg-accented`, `bg-inverted`.
+- Borders: `border-default`, `border-muted`, `border-accented`, `border-inverted`.
+
+### Layout primitives (`main.css` @layer components)
+
+- `.site-container` — max-width + centered + gutter. Wrap page content in this (already used by `pages/index.vue`).
+- `.site-section` — put on every `<section>`: vertical rhythm padding (`--section-gap / 2`) plus `scroll-margin-top: calc(var(--nav-height) + var(--gutter))` so anchor links never hide headings under the sticky nav.
+- Global `html { scroll-behavior: smooth }` is set in base styles (Phase 3 relies on it).
+
+### Component styling rules
+
+- App is wrapped in `<UApp>` in `app.vue` (required by Nuxt UI).
+- One solid primary button per view; secondary actions use `color="neutral"` with `variant="outline"`/`"ghost"`.
+- Cards: Nuxt UI `UCard` (`bg-elevated` semantics built in); badges/buttons via Nuxt UI components, not hand-rolled styles.
+- If a component needs a one-off tweak, prefer the `ui` prop or global config — and if it's a new *token*, add it to `main.css`, not inline.
+
+### Preview
+
+- `/styleguide` (`app/pages/styleguide.vue`) renders every token/primitive visibly. Dev-facing; keep or remove at Phase 8.
 
 ---
 
