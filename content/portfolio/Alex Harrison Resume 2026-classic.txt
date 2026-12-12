@@ -1,0 +1,46 @@
+﻿Alexander Harrison
+
+Email: AlexJHarrison@gmail.com | Phone: 703-795-0918 | 22 Cliffwood Place, Metuchen, NJ 08840
+Github: github.com/alexjharrison | LinkedIn: linkedin.com/in/alexanderjharrison
+Portfolio: aharrison.xyz
+
+About Me
+Full Stack Web Developer with a background in scientific testing and manufacturing automation.  Effective at adapting to new environments and using the tools available to create highly performant and user-focused applications.
+
+
+Proficiencies
+Typescript, Vue + Nuxt, React, Node, Express, SCSS, GraphQL, AWS, Docker, C#, SQL, Laravel
+
+
+Work Experience
+    Software Developer, Incyte Studios, Oklahoma City, OK (remote)
+       March 2021 – September 2023, March 2024 – September 2026
+•  Developed web applications with Vue 3 + Composition API, Typescript, Docker, Hasura, GraphQL, & PostgreSQL stack
+•  Researched & implemented offline-first functionality using URQL Graphcache + PWA
+•  Created automation scripts to generate TS types from GraphQL schema 
+
+    Full Stack Engineer, Cigna Healthcare, Bloomfield, CT (remote)
+       September 2023 – January 2024
+•  Implemented Spotify’s Backstage developer portal platform using Typescript, React, Express and GraphQL
+•  Added features and integrations to interface with multiple enterprise Github instances
+
+   Web Developer, Specified Technologies, Somerville NJ
+       October 2018 – March 2021
+•  Designed build process and wrote all frontend code for STIFirestop.com redesign using Vue static site generator Nuxt to enhance page speed and SEO
+•  Maintained Firestop Locator React Native app 
+•  Built multi-lingual System Selector Tool in Vue so customers can find the appropriate firestop systems for their project
+•  Built full stack Vue/Laravel web portal to replace paper system of tracking all firestop products included in project and generate report including all technical data sheets
+
+   QC Technician, IT Specialist, Ivoclar Vivadent, Somerset NJ
+       May 2012 – May 2018
+•  Designed and implemented tools in C# to automate product manufacturing
+•  Wrote VBA scripts to automate processes in materials QC testing
+•  Performed material quality control testing according to FDA, QSR & ISO requirements
+Education
+   Rutgers Full Stack Web Development Coding Bootcamp, Somerset, NJ	
+	June 2018 – August 2018
+Full time 12-week course dedicated to learning and developing full stack web applications
+   Lehigh University, Bethlehem, PA
+	August 2005 – January 2009
+	Electrical Engineering Coursework
+

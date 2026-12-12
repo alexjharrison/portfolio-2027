@@ -7,6 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
+    "lint": "eslint . --fix",
+    "typecheck": "vue-tsc --build",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
@@ -33,8 +35,12 @@
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
     "vue": "^3.5.46",
     "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vue-tsc": "^3.4.1"
   }
 }
