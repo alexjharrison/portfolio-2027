@@ -31,6 +31,15 @@ Contents:
 - `content/portfolio/` — resume files in PDF/docx/txt formats (2026 versions)
 - `content/Alex Harrison/Resume 2026.md` — markdown resume
 
+## The plan — chunked execution (`PLAN.md`)
+
+The build is planned in `PLAN.md`, split into **Phases 1–8** so each phase fits in one chat session (context limits mean new chats are started regularly).
+- **Phase 2 establishes the style guide** (`app/assets/css/main.css` + rules recorded in PLAN.md) — it is the single source of styling; all later phases must consume its tokens/primitives and never hard-code colors, fonts, or spacing.
+
+- Work phases **in order**; check off items in the progress tracker as you go.
+- When starting a chat, work on exactly one phase: e.g. *"Read PLAN.md and complete Phase N only."*
+- Each phase lists its files, reference material from `content/`, and "Done when" criteria — rely on those rather than asking for prior chat history.
+
 ## Conventions
 
 - App code lives under `app/` (currently just `app.vue`; the site is early-stage).
