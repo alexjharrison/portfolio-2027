@@ -18,7 +18,7 @@ Work is split into **Phases 1–8** below. Each phase is designed to fit in one 
 - [x] Phase 2 — Style Guide (single source of styling)
 - [x] Phase 3 — SiteNav + Hero (`#home`)
 - [x] Phase 4 — About (`#about`) + Skills (`#skills`)
-- [ ] Phase 5 — Work Experience (`#experience`)
+- [x] Phase 5 — Work Experience (`#experience`)
 - [ ] Phase 6 — Personal Projects (`#projects`) + Interests (`#interests`)
 - [ ] Phase 7 — Contact / Footer (`#contact`)
 - [ ] Phase 8 — Polish & verification (build, lint, test cases)

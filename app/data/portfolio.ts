@@ -29,7 +29,55 @@ export interface InterestEntry {
   blurb: string
 }
 
-export const experience: ExperienceEntry[] = []
+// Featured deep-dive role — rendered expanded by default.
+export const featuredExperience: ExperienceEntry = {
+  role: 'Software Developer',
+  company: 'Incyte Studios',
+  dates: 'Mar 2021 – Sep 2023; Mar 2024 – Sep 2026',
+  bullets: [
+    'Core developer on Spyglass, a web app that simulates oil-well configurations from component parts — used by sales engineers to spec parts for prospective wells.',
+    'Built offline-first functionality with custom URQL exchanges that cache mutations in IndexedDB and sync seamlessly when connectivity returns, including conflict resolution for divergent edits.',
+    'Implemented the Okta OAuth login flow integrated with the SK Login Service, auto-triggering sign-in when credentials were missing or expired.',
+    'Created GraphQL codegen tooling so the introspected schema stayed the single source of truth for TypeScript types across every operation.',
+    'Extracted the calculation engine into a private npm library published through an automated versioning/changelog pipeline, with a companion verification app to catch breaking changes.',
+  ],
+}
+
+// Other roles — rendered as expandable cards (collapsed by default).
+export const experience: ExperienceEntry[] = [
+  {
+    role: 'Full Stack Engineer',
+    company: 'Cigna Healthcare',
+    dates: 'Sep 2023 – Jan 2024',
+    bullets: [
+      'Built Cigna’s internal developer portal on Spotify Backstage.',
+      'Centralized access to tools that previously lived in many different locations into one React + TypeScript experience.',
+      'Worked with Node/Express services and enterprise GitHub Actions pipelines.',
+    ],
+  },
+  {
+    role: 'Web Developer (Junior → Web Developer)',
+    company: 'Specified Technologies',
+    dates: 'Oct 2018 – Mar 2021',
+    bullets: [
+      'Single-handedly rewrote the public-facing STIFirestop.com site in Nuxt — statically generated across five regions, three languages, pixel-perfect to designer specs.',
+      'Built a barrier management portal end-to-end (Vue frontend + Laravel backend) that generates PDF inspection reports for approval workflows.',
+      'Maintained the React Native Firestop Locator app between mobile developers and shipped new versions to both app stores.',
+      'Delivered an admin site letting authorized users manage product data without developer involvement.',
+    ],
+  },
+  {
+    role: 'QC Technician / Automation Engineering',
+    company: 'Ivoclar Vivadent',
+    dates: 'May 2012 – May 2018',
+    bullets: [
+      'Self-taught C# and VBA to automate repetitive testing and packaging tasks on the QC floor.',
+      'Built CLI tools that upload CMM measurement and scale data into the LIMS system, plus a WinForms GUI for reprinting individualized RFID/box labels.',
+      'Reverse-engineered the proprietary RFID label code algorithm, replacing vendor software with in-house tooling.',
+      'Partnered with the LEAN team to increase material output from 10k/month to 100k/month.',
+    ],
+  },
+]
 
 export const projects: ProjectEntry[] = []
 
