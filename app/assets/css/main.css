@@ -31,6 +31,20 @@
   --text-3xl: 1.875rem; /* 30px — hero title (mobile) */
   --text-4xl: 2.25rem;  /* 36px — hero title (desktop) */
 
+  /* Brand illustration accents — hero logo flame colors that have no Nuxt UI
+     semantic equivalent. Generates fill-flame / fill-flame-light utilities. */
+  --color-flame: #f97316;        /* warm flame accent (orange-500) */
+  --color-flame-light: #ffedd5;  /* flame highlight (warm off-white, orange-100) */
+}
+
+/* Semantic stroke/fill extensions — Nuxt UI ships stroke-/fill- utilities only
+   for bg/default/inverted. These map the remaining semantic tokens so SVG
+   illustrations can stroke/fill with them without hard-coded hex values.
+   (inline keeps the var() references live across light/dark mode.) */
+@theme inline {
+  --stroke-muted: var(--ui-text-muted);
+  --fill-elevated: var(--ui-bg-elevated);
+
   /* Spacing scale for section rhythm (multiples of the base unit). */
   --spacing-section-gap: 6rem;   /* vertical gap between sections */
 }
