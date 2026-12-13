@@ -12,6 +12,7 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@iconify-json/lucide": "1.2.158",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/image": "2.2.1",
     "@nuxt/ui": "4.13.2",
