@@ -6,6 +6,11 @@
 </template>
 
 <script setup lang="ts">
+// Favicon — the hero logo SVG (kept in sync with app/components/HeroArt.vue)
+useHead({
+  link: [{ rel: 'icon', type: 'image/svg+xml', href: '/hero-logo.svg' }]
+})
+
 useSeoMeta({
   title: 'Alexander Harrison | Full Stack Web Developer',
   description:

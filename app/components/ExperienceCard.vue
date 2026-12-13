@@ -11,7 +11,10 @@ defineProps<{
     <UCollapsible>
       <!-- Trigger: role / company / dates, click toggles the bullets. -->
       <template #default="{ open }">
-        <button type="button" class="group flex w-full items-center justify-between gap-4 text-left">
+        <button
+          type="button"
+          class="group -m-4 flex w-[calc(100%+2rem)] items-center justify-between gap-4 px-4 py-3 text-left transition-colors duration-300 hover:bg-hover-pastel-light dark:hover:bg-hover-pastel-dark focus-visible:bg-hover-pastel-light dark:focus-visible:bg-hover-pastel-dark sm:-m-6 sm:w-[calc(100%+3rem)] sm:px-6 focus-visible:outline-none"
+        >
           <CompanyLogo :company="entry.company" :src="entry.logo" />
           <div class="min-w-0 flex-1">
             <h3 class="text-lg font-semibold text-highlighted">{{ entry.role }}</h3>

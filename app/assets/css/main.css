@@ -35,6 +35,13 @@
      semantic equivalent. Generates fill-flame / fill-flame-light utilities. */
   --color-flame: #f97316;        /* warm flame accent (orange-500) */
   --color-flame-light: #ffedd5;  /* flame highlight (warm off-white, orange-100) */
+
+  /* Pastel hover tint for interactive rows (experience dropdown triggers).
+     Violet family — distinct from the emerald/violet ambient background tints
+     because it's a solid wash, not a soft gradient. Light: pastel lavender;
+     dark: deep muted violet that stays readable against --ui-bg-elevated. */
+  --color-hover-pastel-light: #ede9fe; /* pastel lavender (violet-100) */
+  --color-hover-pastel-dark: #3b2f52;  /* deep muted violet for dark mode */
 }
 
 /* Semantic stroke/fill extensions — Nuxt UI ships stroke-/fill- utilities only
@@ -62,6 +69,14 @@
 
   /* Nuxt UI overrides — radius applies to every themed component. */
   --ui-radius: 0.5rem;
+
+  /* Ambient background gradient (body::before) — tweak here, not in the rule.
+     Tints are percentages mixed into the brand tokens; drift is one full
+     ease-in-out cycle of the slow background movement. */
+  --bg-tint-primary: 24%;  /* emerald primary tint strength */
+  --bg-tint-flame: 18%;    /* warm flame accent tint strength */
+  --bg-tint-violet: 16%;   /* violet aurora tint strength (Tailwind palette token) */
+  --bg-drift-duration: 24s;
 }
 
 /* --------------------------------------------------------------------------
@@ -78,6 +93,53 @@
     color: var(--ui-text);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+  }
+
+  /* Ambient background: two oversized, soft radial tints (brand primary +
+     flame accent) drifting slowly behind all content. Token-only — the tints
+     are color-mix() percentages of --ui-primary / --color-flame, so light and
+     dark mode both stay subtle against --ui-bg without hard-coded hex values.
+     The layer is oversized (inset: -20%) so the drift never exposes an edge. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: -20%;
+    z-index: -1; /* behind page content, above nothing else */
+    pointer-events: none;
+    background:
+      radial-gradient(
+        60rem 60rem at 15% 18%,
+        color-mix(in oklab, var(--ui-primary) var(--bg-tint-primary), transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        42rem 42rem at 55% 8%,
+        color-mix(in oklab, var(--color-violet-500) var(--bg-tint-violet), transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        55rem 55rem at 85% 78%,
+        color-mix(in oklab, var(--color-flame) var(--bg-tint-flame), transparent),
+        transparent 70%
+      );
+    animation: bg-drift var(--bg-drift-duration) ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  @keyframes bg-drift {
+    from {
+      transform: translate3d(-2%, -1.5%, 0) scale(1);
+    }
+    to {
+      transform: translate3d(3%, 2.5%, 0) scale(1.1);
+    }
+  }
+
+  /* Respect reduced-motion preferences: keep the gradient, drop the movement. */
+  @media (prefers-reduced-motion: reduce) {
+    body::before {
+      animation: none;
+    }
   }
 }
 
