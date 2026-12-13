@@ -7,10 +7,10 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Alexander Harrison — Full Stack Web Developer',
+  title: 'Alexander Harrison | Full Stack Web Developer',
   description:
     'Portfolio of Alexander Harrison, a full stack web developer in Metuchen, NJ solving problems with code and tooling, from rough idea to shipped solution.',
-  ogTitle: 'Alexander Harrison — Full Stack Web Developer',
+  ogTitle: 'Alexander Harrison | Full Stack Web Developer',
   ogDescription:
     'Full stack web developer building solutions end-to-end, from rough idea to shipped product.'
 })

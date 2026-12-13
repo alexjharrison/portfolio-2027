@@ -21,7 +21,7 @@ Work is split into **Phases 1–8** below. Each phase is designed to fit in one 
 - [x] Phase 5 — Work Experience (`#experience`)
 - [x] Phase 6 — Personal Projects (`#projects`) + Interests (`#interests`)
 - [x] Phase 7 — Contact / Footer (`#contact`)
-- [ ] Phase 8 — Polish & verification (build, lint, test cases)
+- [x] Phase 8 — Polish & verification (build, lint, test cases)
 
 ---
 
@@ -153,6 +153,12 @@ Run through the full test checklist and fix anything broken:
 6. `pnpm build` and `pnpm generate` succeed; ESLint passes via `@nuxt/eslint`.
 
 Optional polish if context allows: spacing/responsive pass, Nuxt UI theming defaults check. Verify all components still consume only style-guide tokens (no hard-coded values crept in); decide whether to keep or remove `/styleguide`.
+
+**Phase 8 results (completed):**
+- All checklist items verified: seven sections render in order; sticky nav + `scroll-margin-top` clears headings; Incyte featured card expanded by default, other three toggle via `UCollapsible`; résumé button opens `/resume.pdf` in a new tab; email/GitHub/LinkedIn links resolve.
+- `pnpm lint`, `pnpm build`, and `pnpm generate` all pass clean.
+- **Decisions:** keep `/styleguide` (shipped, dev-facing); date ranges keep en dashes (–).
+- **Copy rule added:** no em dashes in any rendered site copy — rewritten with commas, colons, periods, or "|"/"·" separators. En dashes in date ranges are allowed; code comments are unaffected.
 
 ---
 

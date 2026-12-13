@@ -35,7 +35,7 @@ export const featuredExperience: ExperienceEntry = {
   company: 'Incyte Studios',
   dates: 'Mar 2021 – Sep 2023; Mar 2024 – Sep 2026',
   bullets: [
-    'Core developer on Spyglass, a web app that simulates oil-well configurations from component parts — used by sales engineers to spec parts for prospective wells.',
+    'Core developer on Spyglass, a web app that simulates oil-well configurations from component parts, used by sales engineers to spec parts for prospective wells.',
     'Built offline-first functionality with custom URQL exchanges that cache mutations in IndexedDB and sync seamlessly when connectivity returns, including conflict resolution for divergent edits.',
     'Implemented the Okta OAuth login flow integrated with the SK Login Service, auto-triggering sign-in when credentials were missing or expired.',
     'Created GraphQL codegen tooling so the introspected schema stayed the single source of truth for TypeScript types across every operation.',
@@ -60,7 +60,7 @@ export const experience: ExperienceEntry[] = [
     company: 'Specified Technologies',
     dates: 'Oct 2018 – Mar 2021',
     bullets: [
-      'Single-handedly rewrote the public-facing STIFirestop.com site in Nuxt — statically generated across five regions, three languages, pixel-perfect to designer specs.',
+      'Single-handedly rewrote the public-facing STIFirestop.com site in Nuxt, statically generated across five regions and three languages, pixel-perfect to designer specs.',
       'Built a barrier management portal end-to-end (Vue frontend + Laravel backend) that generates PDF inspection reports for approval workflows.',
       'Maintained the React Native Firestop Locator app between mobile developers and shipped new versions to both app stores.',
       'Delivered an admin site letting authorized users manage product data without developer involvement.',
@@ -89,7 +89,7 @@ export const projects: ProjectEntry[] = [
   {
     title: 'Rolling Woods POA Site',
     blurb:
-      'A statically generated Astro site for the Rolling Woods Property Owners Association, with Decap CMS so admins can update content without touching code — every CMS change is saved as a repo commit that regenerates and redeploys the site.',
+      'A statically generated Astro site for the Rolling Woods Property Owners Association, with Decap CMS so admins can update content without touching code. Every CMS change is saved as a repo commit that regenerates and redeploys the site.',
     tech: ['Astro', 'Decap CMS', 'Git-based deploys'],
   },
 ]
@@ -127,12 +127,12 @@ export const interests: InterestEntry[] = [
   {
     title: 'Local LLMs',
     blurb:
-      'Privacy keeps me away from cloud chatbots — I run open-weight models on my own machine instead, including one that helps me work through this very job search.',
+      'Privacy keeps me away from cloud chatbots, so I run open-weight models on my own machine instead, including one that helps me work through this very job search.',
   },
   {
     title: '8-bit Computer',
     blurb:
-      'A functioning 8-bit computer with 16 bytes of RAM built across nine breadboards — now hanging on my office wall. It taught me the low-level hardware architecture underneath everything we write code for.',
+      'A functioning 8-bit computer with 16 bytes of RAM built across nine breadboards, now hanging on my office wall. It taught me the low-level hardware architecture underneath everything we write code for.',
   },
   {
     title: 'Hobby Coding',

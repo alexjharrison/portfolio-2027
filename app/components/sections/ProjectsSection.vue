@@ -4,7 +4,7 @@ import { experiments, projects } from '~/data/portfolio'
 
 <template>
   <section id="projects" class="site-section">
-    <SectionHeading title="Personal Projects" subtitle="Side projects built for my community — and a shelf of experiments." />
+    <SectionHeading title="Personal Projects" subtitle="Side projects built for my community, plus a shelf of experiments." />
 
     <div class="grid gap-4 sm:grid-cols-2">
       <ProjectCard v-for="project in projects" :key="project.title" :project="project" />
@@ -15,7 +15,7 @@ import { experiments, projects } from '~/data/portfolio'
       <ul class="mt-3 space-y-2">
         <li v-for="experiment in experiments" :key="experiment.title" class="flex flex-wrap items-baseline gap-x-2 text-sm">
           <span class="font-medium text-default">{{ experiment.title }}</span>
-          <span aria-hidden="true" class="text-dimmed">—</span>
+          <span aria-hidden="true" class="text-dimmed">·</span>
           <span class="font-mono text-xs text-muted">{{ experiment.note }}</span>
         </li>
       </ul>

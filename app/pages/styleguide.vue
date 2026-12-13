@@ -1,5 +1,5 @@
 <script setup lang="ts">
-definePageMeta({ title: 'Style Guide — Alexander Harrison' })
+definePageMeta({ title: 'Style Guide | Alexander Harrison' })
 
 const semanticBg = [
   { name: 'bg-default', class: 'bg-default border border-muted' },
@@ -20,7 +20,7 @@ const semanticText = [
 const typeScale = [
   { token: '--text-xs (12px)', class: 'text-xs', sample: 'Meta labels, badges' },
   { token: '--text-sm (14px)', class: 'text-sm', sample: 'Secondary text, captions' },
-  { token: '--text-base (16px)', class: 'text-base', sample: 'Body copy — the default' },
+  { token: '--text-base (16px)', class: 'text-base', sample: 'Body copy (the default)' },
   { token: '--text-lg (18px)', class: 'text-lg', sample: 'Lead paragraphs, card titles' },
   { token: '--text-xl (20px)', class: 'text-xl', sample: 'Subheadings' },
   { token: '--text-2xl (24px)', class: 'text-2xl font-bold', sample: 'Section headings' },
@@ -43,7 +43,7 @@ const primaryShades = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]
     <header class="mb-10">
       <h1 class="text-3xl font-bold text-highlighted">Style Guide</h1>
       <p class="mt-2 text-muted">
-        Dev-facing preview of every token and primitive. Components consume these — never hard-code values.
+        Dev-facing preview of every token and primitive. Components consume these; never hard-code values.
         Conventions are recorded in PLAN.md → “Style guide rules”.
       </p>
     </header>
@@ -78,7 +78,7 @@ const primaryShades = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]
           <h3 class="text-sm font-semibold text-toned mb-2">Text</h3>
           <div class="space-y-2">
             <p v-for="swatch in semanticText" :key="swatch.name" :class="[swatch.class, 'font-mono text-sm']">
-              {{ swatch.name }} — the quick brown fox
+              {{ swatch.name }}: the quick brown fox
             </p>
           </div>
         </div>
@@ -111,8 +111,8 @@ const primaryShades = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]
     <section class="mb-10">
       <h2 class="text-xl font-bold text-highlighted mb-3">Layout primitives</h2>
       <ul class="list-disc pl-5 space-y-1 text-sm text-muted">
-        <li><code class="font-mono">.site-container</code> — max content width (<code class="font-mono">--content-width: 64rem</code>) + gutter; this page uses it.</li>
-        <li><code class="font-mono">.site-section</code> — vertical rhythm (<code class="font-mono">--section-gap / 2</code> padding) + <code class="font-mono">scroll-margin-top</code> clearing the sticky nav.</li>
+        <li><code class="font-mono">.site-container</code>: max content width (<code class="font-mono">--content-width: 64rem</code>) + gutter; this page uses it.</li>
+        <li><code class="font-mono">.site-section</code>: vertical rhythm (<code class="font-mono">--section-gap / 2</code> padding) + <code class="font-mono">scroll-margin-top</code> clearing the sticky nav.</li>
       </ul>
     </section>
 
