@@ -1,5 +1,7 @@
 <template>
   <section id="home" class="site-section">
+    <div class="grid items-center gap-8 md:grid-cols-[1fr_16rem] lg:grid-cols-[1fr_20rem]">
+      <div>
     <p class="text-sm font-medium text-muted uppercase tracking-wide">
       Metuchen, NJ
     </p>
@@ -21,6 +23,9 @@
         variant="outline"
         size="lg"
       >Get in Touch</UButton>
+    </div>
+      </div>
+      <HeroArt class="hidden md:block" />
     </div>
   </section>
 </template>

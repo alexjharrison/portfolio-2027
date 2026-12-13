@@ -91,4 +91,19 @@
   .site-section:first-of-type {
     padding-top: calc(var(--section-gap) / 4);
   }
+
+  /* Decorative divider between sections: a thin rule that fades in from both
+     edges and is strongest at the center (gradient fade rule). Token-only —
+     uses --ui-border so it adapts to light/dark automatically. */
+  .section-divider {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--ui-border) 35%,
+      var(--ui-border) 65%,
+      transparent
+    );
+  }
 }
