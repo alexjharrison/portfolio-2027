@@ -20,7 +20,7 @@ Work is split into **Phases 1–8** below. Each phase is designed to fit in one 
 - [x] Phase 4 — About (`#about`) + Skills (`#skills`)
 - [x] Phase 5 — Work Experience (`#experience`)
 - [x] Phase 6 — Personal Projects (`#projects`) + Interests (`#interests`)
-- [ ] Phase 7 — Contact / Footer (`#contact`)
+- [x] Phase 7 — Contact / Footer (`#contact`)
 - [ ] Phase 8 — Polish & verification (build, lint, test cases)
 
 ---
@@ -37,7 +37,7 @@ Sections render top-to-bottom, each with an `id` anchor:
    - **Expandable cards** for the other three roles: Cigna Healthcare (Backstage developer portal), Specified Technologies (STIFirestop Nuxt rewrite, Vue/Laravel portal, React Native locator app), Ivoclar Vivadent (C#/VBA QC automation, LEAN output gains). Each shows role/company/dates collapsed; click expands bullets. Use Nuxt UI `Accordion`/`Collapsible`.
 5. **Personal Projects** (`#projects`) — Two writeup cards: Roller Derby Slack Eventbot (Bolt-JS, Express/Netlify function, Supabase, Blocks UI) and Rolling Woods POA site (Astro + Decap CMS). Below them a compact "Experiments" list from the commented-out ideas: Halloween Doorbell, Secret Santa Matcher, Easter Trivia, TV Exercise Game, Roller Derby Practice App — one line each with its tech note.
 6. **Interests** (`#interests`) — Four tech-hobby cards (running/biking excluded): Home Server/UnRAID, Local LLMs, 8-bit Computer, Hobby Coding. Short blurb per card drawn from `content/interests/*.md`.
-7. **Contact / Footer** (`#contact`) — Email, GitHub (github.com/alexjharrison), LinkedIn (linkedin.com/in/alexanderjharrison) links plus a "Download Résumé" button linking to `/resume.pdf` with the `download` attribute.
+7. **Contact / Footer** (`#contact`) — Email, GitHub (github.com/alexjharrison), LinkedIn (linkedin.com/in/alexanderjharrison) links plus a "View Résumé" button opening `/resume.pdf` in a new tab.
 
 ## Architecture changes
 
@@ -136,8 +136,8 @@ The largest phase — do it alone in its own chat if context is tight.
 ## Phase 7 — Contact / Footer (`#contact`)
 
 - Email (mailto), GitHub, LinkedIn links per spec.
-- "Download Résumé" button → `/resume.pdf` with `download` attribute.
-- Note: email address is redacted in the markdown resume copy — ask Alex for the real value or read it from an un-redacted source; do not guess.
+- "View Résumé" button → opens `/resume.pdf` in a new tab (`target="_blank"`; download attribute dropped per Alex).
+- Note: email address is redacted in the markdown resume copy — ask Alex for the real value or read it from an un-redacted source; do not guess. (Resolved: `AlexJHarrison@gmail.com`, found in `content/portfolio/Alex Harrison Resume 2026.txt`.)
 
 **Done when:** all links resolve; résumé button downloads the PDF.
 
@@ -148,7 +148,7 @@ Run through the full test checklist and fix anything broken:
 1. `pnpm dev` — page renders all seven sections in order at `/`.
 2. Sticky nav scrolls smoothly to each section id without headings hiding under the nav.
 3. Experience: Incyte expanded by default; other three toggle correctly.
-4. Résumé button downloads `/resume.pdf`.
+4. Résumé button opens `/resume.pdf` in a new tab.
 5. External links (GitHub, LinkedIn, mailto) resolve.
 6. `pnpm build` and `pnpm generate` succeed; ESLint passes via `@nuxt/eslint`.
 
