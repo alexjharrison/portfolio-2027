@@ -14,7 +14,9 @@
     <SectionDivider />
     <SectionsInterestsSection id="interests" />
     <SectionDivider />
-      <SectionsContactSection id="contact" />
+    <SectionsEducationSection id="education" />
+    <SectionDivider />
+    <SectionsContactSection id="contact" />
     </main>
   </div>
 </template>

@@ -1,16 +1,5 @@
 <script setup lang="ts">
-const education = [
-  {
-    school: 'Rutgers University',
-    detail: 'Full Stack Web Development Bootcamp (2018)',
-    note: 'A three-month intensive covering React, Node, SQL/NoSQL, and build pipelines.',
-  },
-  {
-    school: 'Lehigh University',
-    detail: 'Electrical engineering coursework (2005–2009)',
-    note: 'Studied electrical engineering with a minor in economics.',
-  },
-]
+// Education moved to its own quiet section near the bottom of the page.
 </script>
 
 <template>
@@ -28,17 +17,5 @@ const education = [
         Python on the back. I enjoy owning a feature all the way from schema to UI.
       </p>
     </div>
-
-    <UCard class="mt-8">
-      <h3 class="text-lg font-semibold text-highlighted">Education</h3>
-      <ul class="mt-4 space-y-3">
-        <li v-for="item in education" :key="item.school">
-          <p class="text-base font-medium text-default">
-            {{ item.school }}: {{ item.detail }}
-          </p>
-          <p class="mt-0.5 text-sm text-muted">{{ item.note }}</p>
-        </li>
-      </ul>
-    </UCard>
   </section>
 </template>

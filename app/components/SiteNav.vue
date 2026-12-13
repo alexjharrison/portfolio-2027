@@ -29,6 +29,9 @@ const links = [
           </a>
         </li>
       </ul>
+      <!-- Color mode toggle: defaults to the system/browser preference until
+           the user explicitly picks light or dark. -->
+      <UColorModeButton class="ml-auto shrink-0" />
     </div>
   </nav>
 </template>

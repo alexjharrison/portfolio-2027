@@ -10,10 +10,15 @@ defineProps<{
   <UCard class="ring ring-primary/30">
     <UBadge color="primary" variant="subtle" size="sm" class="mb-4">Featured role</UBadge>
 
-    <h3 class="text-lg font-semibold text-highlighted">{{ entry.role }}</h3>
-    <p class="mt-1 text-sm text-muted">
-      {{ entry.company }} · <span class="font-mono text-xs">{{ entry.dates }}</span>
-    </p>
+    <div class="flex items-center gap-4">
+      <CompanyLogo :company="entry.company" :src="entry.logo" />
+      <div class="min-w-0 flex-1">
+        <h3 class="text-lg font-semibold text-highlighted">{{ entry.role }}</h3>
+        <p class="mt-1 text-sm text-muted">
+          {{ entry.company }} · <span class="font-mono text-xs">{{ entry.dates }}</span>
+        </p>
+      </div>
+    </div>
 
     <ul class="mt-4 space-y-2 border-t border-muted pt-4">
       <li v-for="bullet in entry.bullets" :key="bullet" class="flex gap-2 text-sm text-default">

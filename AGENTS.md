@@ -40,6 +40,10 @@ The build is planned in `PLAN.md`, split into **Phases 1–8** so each phase fit
 - When starting a chat, work on exactly one phase: e.g. *"Read PLAN.md and complete Phase N only."*
 - Each phase lists its files, reference material from `content/`, and "Done when" criteria — rely on those rather than asking for prior chat history.
 
+## Known screenshot artifact — Nuxt DevTools/DevFrames floating icon
+
+Because `nuxt.config.ts` has `devtools: { enabled: true }`, dev mode renders a small floating **Nuxt DevTools onboarding pill** (`<devframes-onboard>` web component) in the **bottom-left corner** of every page. It shows up in screenshots taken with the playwright-screenshot skill and is **expected, not a bug**. Ignore it when reviewing screenshots — don't try to "fix" or remove it as part of styling work.
+
 ## Conventions
 
 - App code lives under `app/` (currently just `app.vue`; the site is early-stage).

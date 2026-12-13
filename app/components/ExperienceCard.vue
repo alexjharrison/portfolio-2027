@@ -12,7 +12,8 @@ defineProps<{
       <!-- Trigger: role / company / dates, click toggles the bullets. -->
       <template #default="{ open }">
         <button type="button" class="group flex w-full items-center justify-between gap-4 text-left">
-          <div>
+          <CompanyLogo :company="entry.company" :src="entry.logo" />
+          <div class="min-w-0 flex-1">
             <h3 class="text-lg font-semibold text-highlighted">{{ entry.role }}</h3>
             <p class="mt-1 text-sm text-muted">
               {{ entry.company }} · <span class="font-mono text-xs">{{ entry.dates }}</span>

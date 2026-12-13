@@ -6,6 +6,9 @@ export interface ExperienceEntry {
   company: string
   dates: string
   bullets: string[]
+  /** Optional path to a logo in public/ (e.g. '/logos/cigna.svg'). When absent,
+   *  CompanyLogo renders a monogram placeholder instead. */
+  logo?: string
 }
 
 export interface ProjectEntry {
