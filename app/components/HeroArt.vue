@@ -40,7 +40,8 @@
          bottom-left of the triangle layout, centered at (96, 117), bottom edge
          aligned with the derrick's base at y=132 -->
     <g transform="translate(75.6,96.3) scale(1.7)">
-      <path class="fill-primary" d="M5 9 C5 5 8 3 12 3 C16 3 19 5 19 9
+      <path
+class="fill-primary" d="M5 9 C5 5 8 3 12 3 C16 3 19 5 19 9
              C19 12 17.8 14.5 17 17 C16.4 18.9 16 21 14.8 21
              C13.6 21 13.4 18.5 13 16.5 C12.8 15.4 11.2 15.4 11 16.5
              C10.6 18.5 10.4 21 9.2 21 C8 21 7.6 18.9 7 17
@@ -49,7 +50,8 @@
            even margin from the outer outline and clears the root notch) -->
       <!-- Intentionally white in both light and dark mode (fixed brand detail,
            not a theme token) -->
-      <path class="fill-white" transform="translate(6,4) scale(0.5)"
+      <path
+class="fill-white" transform="translate(6,4) scale(0.5)"
             d="M5 9 C5 5 8 3 12 3 C16 3 19 5 19 9
              C19 12 17.8 14.5 17 17 C16.4 18.9 16 21 14.8 21
              C13.6 21 13.4 18.5 13 16.5 C12.8 15.4 11.2 15.4 11 16.5
@@ -60,12 +62,14 @@
     <!-- Flame (Specified Technologies / STIFirestop) — brand flame accent,
          top-middle of the triangle layout, centered at (128, 78) -->
     <g transform="translate(107.6,59.7) scale(1.7)">
-      <path class="fill-flame" d="M12 2 C9.5 5.5 6 8.5 6 13.5 a6 6 0 0 0 12 0
+      <path
+class="fill-flame" d="M12 2 C9.5 5.5 6 8.5 6 13.5 a6 6 0 0 0 12 0
              C18 10.5 16.5 8.5 15 6.5 C14.5 8 13.6 9 12.5 9.7
              C13.2 7 12.8 4.5 12 2 Z" />
       <!-- Inner highlight — warm off-white reads best against the flame on the
            emerald-tinted screen (a green core would fight the palette) -->
-      <path class="fill-flame-light" d="M12 11 c-1.6 2 -3 3.2 -3 5.3 a3 3 0 0 0 6 0
+      <path
+class="fill-flame-light" d="M12 11 c-1.6 2 -3 3.2 -3 5.3 a3 3 0 0 0 6 0
              c0 -1.9 -1.3 -3.1 -2.1 -4.3 -.4 .8 -1 1.4 -1.6 1.9 Z" />
     </g>
 
@@ -74,7 +78,8 @@
          bottom edge at y=132 -->
     <g transform="translate(136.9,96.3) scale(1.7)">
       <!-- Tower: legs + top beam -->
-      <path fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-primary"
+      <path
+fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-primary"
             d="M7.5 21 L10.5 6 H13.5 L16.5 21" />
       <!-- Cross braces -->
       <g fill="none" stroke-width="1.6" stroke-linecap="round" class="stroke-primary">

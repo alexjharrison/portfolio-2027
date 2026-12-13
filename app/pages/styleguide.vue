@@ -113,7 +113,20 @@ const primaryShades = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950]
       <ul class="list-disc pl-5 space-y-1 text-sm text-muted">
         <li><code class="font-mono">.site-container</code>: max content width (<code class="font-mono">--content-width: 64rem</code>) + gutter; this page uses it.</li>
         <li><code class="font-mono">.site-section</code>: vertical rhythm (<code class="font-mono">--section-gap / 2</code> padding) + <code class="font-mono">scroll-margin-top</code> clearing the sticky nav.</li>
+        <li><code class="font-mono">.cta-panel</code> / <code class="font-mono">.cta-panel-body</code>: 1px gradient ring (primary → flame) around an elevated body — see sample below.</li>
       </ul>
+
+      <!-- CTA panel primitive sample -->
+      <div class="cta-panel mt-4">
+        <div class="cta-panel-body p-6">
+          <h3 class="text-xl font-semibold text-highlighted">Let's build something.</h3>
+          <p class="mt-2 max-w-prose text-base text-muted">
+            High-emphasis call-to-action block: gradient ring from
+            <code class="font-mono text-sm">--cta-ring-start</code> to
+            <code class="font-mono text-sm">--cta-ring-end</code>, elevated fill inside.
+          </p>
+        </div>
+      </div>
     </section>
 
     <!-- Sample card -->

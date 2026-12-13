@@ -30,9 +30,17 @@ export interface SkillGroupData {
   skills: string[]
 }
 
+export interface InterestImage {
+  src: string
+  alt: string
+  /** 'logo' renders as a small chip; 'photo' gets a larger frame. Defaults to 'logo'. */
+  variant?: 'logo' | 'photo'
+}
+
 export interface InterestEntry {
   title: string
   blurb: string
+  images?: InterestImage[]
 }
 
 // Featured deep-dive role — rendered expanded by default.
@@ -89,7 +97,7 @@ export const projects: ProjectEntry[] = [
   {
     title: 'Roller Derby Slack Eventbot',
     blurb:
-      'A Slack bot for my roller derby team that lists upcoming events, lets players RSVP, and posts notifications when new events are added. An admin-only section manages the event roster, with the UI built in Slack\'s "Blocks" layout engine.',
+      'A Slack bot for my local roller derby team that lists upcoming events, lets players RSVP, and posts notifications when new events are added. An admin-only section manages the event roster, with the UI built in Slack\'s "Blocks" layout engine.',
     tech: ['TypeScript', 'Bolt-JS', 'Express (Netlify function)', 'Supabase', 'Slack Blocks'],
   },
   {
@@ -153,20 +161,40 @@ export const interests: InterestEntry[] = [
     title: 'Home Server',
     blurb:
       'An UnRAID NAS running Pi-Hole for whole-home ad blocking, Docker-hosted apps on the local network, and synced offsite backup in a second build. Plus a cloud VPS with Caddy & Docker for public proof-of-concept apps.',
+    images: [
+      { src: '/interests/unraid.svg', alt: 'UnRAID logo' },
+      { src: '/interests/pihole.svg', alt: 'Pi-hole logo' },
+      { src: '/interests/docker.svg', alt: 'Docker logo' },
+    ],
   },
   {
     title: 'Local LLMs',
     blurb:
       'Privacy keeps me away from cloud chatbots, so I run open-weight models on my own machine instead, including one that helps me work through this very job search.',
+    images: [
+      { src: '/interests/lmstudio.svg', alt: 'LM Studio logo' },
+      { src: '/interests/qwen.svg', alt: 'Qwen logo' },
+      { src: '/interests/gemma.svg', alt: 'Gemma logo' },
+    ],
   },
   {
     title: '8-bit Computer',
     blurb:
       'A functioning 8-bit computer with 16 bytes of RAM built across nine breadboards, now hanging on my office wall. It taught me the low-level hardware architecture underneath everything we write code for.',
+    images: [
+      { src: '/interests/8-bit-computer-1.jpg', alt: 'The 8-bit computer, front view', variant: 'photo' },
+      { src: '/interests/8-bit-computer-2.jpg', alt: 'The 8-bit computer, side view', variant: 'photo' },
+      { src: '/interests/8-bit-computer-3.jpg', alt: 'The 8-bit computer, detail view', variant: 'photo' },
+    ],
   },
   {
     title: 'Hobby Coding',
     blurb:
       'Puzzle solving at its best: I love hunting down the most elegant solution instead of a brute-force one, and the learning paths never run out. A jack of all trades with deep expertise in a few fields.',
+    images: [
+      { src: '/interests/advent-of-code.svg', alt: 'Advent of Code logo' },
+      { src: '/interests/leetcode.svg', alt: 'LeetCode logo' },
+      { src: '/interests/codingame.svg', alt: 'CodinGame logo' },
+    ],
   },
 ]

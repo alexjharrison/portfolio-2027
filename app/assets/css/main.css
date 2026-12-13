@@ -52,6 +52,12 @@
   --stroke-muted: var(--ui-text-muted);
   --fill-elevated: var(--ui-bg-elevated);
 
+  /* Logo chip background — more contrast against the card surface than
+     bg-elevated: darker in light mode, lighter in dark mode. Mixed from
+     --ui-bg-elevated so it tracks the theme without hard-coded hex. */
+  --color-logo-chip-light: color-mix(in oklab, var(--ui-bg-elevated) 86%, black);
+  --color-logo-chip-dark: color-mix(in oklab, var(--ui-bg-elevated) 90%, white);
+
   /* Spacing scale for section rhythm (multiples of the base unit). */
   --spacing-section-gap: 6rem;   /* vertical gap between sections */
 }
@@ -77,6 +83,13 @@
   --bg-tint-flame: 18%;    /* warm flame accent tint strength */
   --bg-tint-violet: 16%;   /* violet aurora tint strength (Tailwind palette token) */
   --bg-drift-duration: 24s;
+
+  /* CTA panel ring — the thin gradient border around the contact panel. Both
+     stops are derived from brand tokens (primary + flame accent), so it echoes
+     the ambient background and adapts to light/dark without hard-coded hex. */
+  --cta-ring-angle: 135deg;
+  --cta-ring-start: var(--ui-primary);
+  --cta-ring-end: color-mix(in oklab, var(--color-flame) 70%, transparent);
 }
 
 /* --------------------------------------------------------------------------
@@ -166,6 +179,24 @@
      half a gap. */
   .site-section:first-of-type {
     padding-top: calc(var(--section-gap) / 4);
+  }
+
+  /* CTA panel: a 1px gradient ring (primary → flame) around an elevated body.
+     The outer element is the border; the inner element supplies the fill and
+     radius so the ring stays crisp at --ui-radius. */
+  .cta-panel {
+    padding: 1px;
+    border-radius: calc(var(--ui-radius) + 0.25rem);
+    background-image: linear-gradient(
+      var(--cta-ring-angle),
+      var(--cta-ring-start),
+      var(--cta-ring-end)
+    );
+  }
+
+  .cta-panel-body {
+    border-radius: var(--ui-radius);
+    background-color: var(--ui-bg-elevated);
   }
 
   /* Decorative divider between sections: a thin rule that fades in from both

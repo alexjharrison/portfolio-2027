@@ -192,6 +192,7 @@ Established in Phase 2. **Canonical reference — every later phase must adhere 
 - `--gutter: 1rem` — horizontal page padding.
 - `--nav-height: 4rem` — sticky SiteNav height (used by Phase 3).
 - `--section-gap: 6rem` (`--spacing-section-gap` in `@theme`) — vertical rhythm between sections.
+- CTA ring tokens (added with the Phase 7 contact redesign): `--cta-ring-angle`, `--cta-ring-start` (`--ui-primary`), `--cta-ring-end` (flame accent via `color-mix`) — tweak the gradient in one place.
 
 **Nuxt UI overrides:**
 - `--ui-radius: 0.5rem` — border radius for all themed components.
@@ -207,6 +208,7 @@ Established in Phase 2. **Canonical reference — every later phase must adhere 
 - `.site-container` — max-width + centered + gutter. Wrap page content in this (already used by `pages/index.vue`).
 - `.site-section` — put on every `<section>`: vertical rhythm padding (`--section-gap / 2`) plus `scroll-margin-top: calc(var(--nav-height) + var(--gutter))` so anchor links never hide headings under the sticky nav.
 - Global `html { scroll-behavior: smooth }` is set in base styles (Phase 3 relies on it).
+- `.cta-panel` / `.cta-panel-body` — a 1px gradient ring (primary → flame) around an elevated body. Outer element draws the border, inner supplies fill + radius. Used by `ContactSection`; reuse for any future high-emphasis call-to-action block.
 
 ### Component styling rules
 

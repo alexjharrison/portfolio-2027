@@ -23,7 +23,7 @@ const initials = computed(() =>
     :src="src"
     :alt="`${company} logo`"
     class="size-10 shrink-0 rounded-md object-contain"
-  />
+  >
   <div
     v-else
     aria-hidden="true"
