@@ -28,9 +28,11 @@
     <!-- Screen tint + bezel details -->
     <rect x="66" y="54" width="124" height="88" rx="8" class="fill-primary opacity-10" />
     <circle cx="192" cy="151" r="3.5" class="fill-primary" />
-    <g stroke-width="4" stroke-linecap="round" opacity="60" class="stroke-muted">
-      <line x1="72" y1="148" x2="88" y2="148" />
-      <line x1="72" y1="155" x2="96" y2="155" />
+    <!-- Bezel vent lines — thinner, evenly spaced within the visible bezel
+         strip (y=142 screen edge to ~y=157 inner body stroke), centered at 149.5 -->
+    <g stroke-width="2.5" stroke-linecap="round" opacity="60" class="stroke-muted">
+      <line x1="72" y1="146.5" x2="88" y2="146.5" />
+      <line x1="72" y1="152.5" x2="96" y2="152.5" />
     </g>
 
     <!-- ===== Icons on screen ===== -->
@@ -43,7 +45,9 @@
              C6.2 14.5 5 12 5 9 Z" />
       <!-- Inner tooth (same silhouette, scaled down and lifted so it keeps an
            even margin from the outer outline and clears the root notch) -->
-      <path class="fill-elevated" transform="translate(6,4) scale(0.5)"
+      <!-- Intentionally white in both light and dark mode (fixed brand detail,
+           not a theme token) -->
+      <path class="fill-white" transform="translate(6,4) scale(0.5)"
             d="M5 9 C5 5 8 3 12 3 C16 3 19 5 19 9
              C19 12 17.8 14.5 17 17 C16.4 18.9 16 21 14.8 21
              C13.6 21 13.4 18.5 13 16.5 C12.8 15.4 11.2 15.4 11 16.5
@@ -72,17 +76,18 @@
         <path d="M8.9 16.5 H15.1" />
         <path d="M9.9 11.5 H14.1" />
       </g>
-      <!-- Oil geyser bursting out of the top -->
-      <g fill="none" stroke-width="2" stroke-linecap="round" class="stroke-inverted">
+      <!-- Oil geyser bursting out of the top — intentionally black in both
+           light and dark mode (fixed brand detail, not a theme token) -->
+      <g fill="none" stroke-width="2" stroke-linecap="round" class="stroke-black">
         <!-- Main plume, arcing right -->
         <path d="M12 5 C10.4 2.6 11.8 0.6 14.2 0.9 C16.4 1.2 17.6 3 17.4 5.2" />
         <!-- Smaller flick, arcing left -->
         <path d="M12 5 C10.9 3.6 9.7 2.8 8.5 3.2" />
       </g>
       <!-- Oil droplets -->
-      <circle cx="18.9" cy="7.2" r="1.2" class="fill-inverted" />
-      <circle cx="19.8" cy="3.2" r="0.9" class="fill-inverted" />
-      <circle cx="7.4" cy="5" r="1" class="fill-inverted" />
+      <circle cx="18.9" cy="7.2" r="1.2" class="fill-black" />
+      <circle cx="19.8" cy="3.2" r="0.9" class="fill-black" />
+      <circle cx="7.4" cy="5" r="1" class="fill-black" />
     </g>
   </svg>
 </template>
