@@ -36,8 +36,10 @@
     </g>
 
     <!-- ===== Icons on screen ===== -->
-    <!-- Tooth (Ivoclar Vivadent) — primary with elevated inner tooth, centered at (90, 98) -->
-    <g transform="translate(72.6,80.6) scale(1.45)">
+    <!-- Tooth (Ivoclar Vivadent) — primary with elevated inner tooth,
+         bottom-left of the triangle layout, centered at (96, 117), bottom edge
+         aligned with the derrick's base at y=132 -->
+    <g transform="translate(75.6,96.3) scale(1.7)">
       <path class="fill-primary" d="M5 9 C5 5 8 3 12 3 C16 3 19 5 19 9
              C19 12 17.8 14.5 17 17 C16.4 18.9 16 21 14.8 21
              C13.6 21 13.4 18.5 13 16.5 C12.8 15.4 11.2 15.4 11 16.5
@@ -55,8 +57,9 @@
              C6.2 14.5 5 12 5 9 Z" />
     </g>
 
-    <!-- Flame (Specified Technologies / STIFirestop) — brand flame accent, centered at (128, 98) -->
-    <g transform="translate(110.6,82.8) scale(1.45)">
+    <!-- Flame (Specified Technologies / STIFirestop) — brand flame accent,
+         top-middle of the triangle layout, centered at (128, 78) -->
+    <g transform="translate(107.6,59.7) scale(1.7)">
       <path class="fill-flame" d="M12 2 C9.5 5.5 6 8.5 6 13.5 a6 6 0 0 0 12 0
              C18 10.5 16.5 8.5 15 6.5 C14.5 8 13.6 9 12.5 9.7
              C13.2 7 12.8 4.5 12 2 Z" />
@@ -66,8 +69,10 @@
              c0 -1.9 -1.3 -3.1 -2.1 -4.3 -.4 .8 -1 1.4 -1.6 1.9 Z" />
     </g>
 
-    <!-- Oil derrick shooting oil (replaces stethoscope) — centered at (166, 98) -->
-    <g transform="translate(148.6,82) scale(1.45)">
+    <!-- Oil derrick shooting oil (replaces stethoscope) — bottom-right of the
+         triangle layout, centered at (160, 114), base aligned with the tooth's
+         bottom edge at y=132 -->
+    <g transform="translate(136.9,96.3) scale(1.7)">
       <!-- Tower: legs + top beam -->
       <path fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="stroke-primary"
             d="M7.5 21 L10.5 6 H13.5 L16.5 21" />
