@@ -79,9 +79,28 @@ export const experience: ExperienceEntry[] = [
   },
 ]
 
-export const projects: ProjectEntry[] = []
+export const projects: ProjectEntry[] = [
+  {
+    title: 'Roller Derby Slack Eventbot',
+    blurb:
+      'A Slack bot for my roller derby team that lists upcoming events, lets players RSVP, and posts notifications when new events are added. An admin-only section manages the event roster, with the UI built in Slack\'s "Blocks" layout engine.',
+    tech: ['TypeScript', 'Bolt-JS', 'Express (Netlify function)', 'Supabase', 'Slack Blocks'],
+  },
+  {
+    title: 'Rolling Woods POA Site',
+    blurb:
+      'A statically generated Astro site for the Rolling Woods Property Owners Association, with Decap CMS so admins can update content without touching code — every CMS change is saved as a repo commit that regenerates and redeploys the site.',
+    tech: ['Astro', 'Decap CMS', 'Git-based deploys'],
+  },
+]
 
-export const experiments: ExperimentEntry[] = []
+export const experiments: ExperimentEntry[] = [
+  { title: 'Halloween Doorbell', note: 'WebAudio API' },
+  { title: 'Secret Santa Matcher', note: 'Compute + Email' },
+  { title: 'Easter Trivia', note: 'Real-time chat + sockets' },
+  { title: 'TV Exercise Game', note: 'First WebSocket, audio' },
+  { title: 'Roller Derby Practice App', note: 'PWA, text-to-speech' },
+]
 
 export const skillGroups: SkillGroupData[] = [
   {
@@ -98,4 +117,26 @@ export const skillGroups: SkillGroupData[] = [
   },
 ]
 
-export const interests: InterestEntry[] = []
+// Tech hobbies only — running/biking are intentionally excluded.
+export const interests: InterestEntry[] = [
+  {
+    title: 'Home Server',
+    blurb:
+      'An UnRAID NAS running Pi-Hole for whole-home ad blocking, Docker-hosted apps on the local network, and synced offsite backup in a second build. Plus a cloud VPS with Caddy & Docker for public proof-of-concept apps.',
+  },
+  {
+    title: 'Local LLMs',
+    blurb:
+      'Privacy keeps me away from cloud chatbots — I run open-weight models on my own machine instead, including one that helps me work through this very job search.',
+  },
+  {
+    title: '8-bit Computer',
+    blurb:
+      'A functioning 8-bit computer with 16 bytes of RAM built across nine breadboards — now hanging on my office wall. It taught me the low-level hardware architecture underneath everything we write code for.',
+  },
+  {
+    title: 'Hobby Coding',
+    blurb:
+      'Puzzle solving at its best: I love hunting down the most elegant solution instead of a brute-force one, and the learning paths never run out. A jack of all trades with deep expertise in a few fields.',
+  },
+]

@@ -7,6 +7,8 @@ defineProps<{
 </script>
 
 <template>
-  <!-- Hobby interest card — to be built in Phase 6. -->
-  <div />
+  <UCard class="h-full">
+    <h3 class="text-lg font-semibold text-highlighted">{{ interest.title }}</h3>
+    <p class="mt-2 text-sm text-default">{{ interest.blurb }}</p>
+  </UCard>
 </template>
