@@ -19,7 +19,10 @@ export interface ProjectEntry {
 
 export interface ExperimentEntry {
   title: string
+  /** Tech used, shown as a small mono meta label. */
   note: string
+  /** One short sentence on what the experiment did / accomplished. */
+  outcome: string
 }
 
 export interface SkillGroupData {
@@ -98,11 +101,35 @@ export const projects: ProjectEntry[] = [
 ]
 
 export const experiments: ExperimentEntry[] = [
-  { title: 'Halloween Doorbell', note: 'WebAudio API' },
-  { title: 'Secret Santa Matcher', note: 'Compute + Email' },
-  { title: 'Easter Trivia', note: 'Real-time chat + sockets' },
-  { title: 'TV Exercise Game', note: 'First WebSocket, audio' },
-  { title: 'Roller Derby Practice App', note: 'PWA, text-to-speech' },
+  {
+    title: 'Halloween Doorbell',
+    note: 'WebAudio API',
+    outcome:
+      'A pandemic-era app that let us hand out candy to trick-or-treaters while staying socially distanced.',
+  },
+  {
+    title: 'Secret Santa Matcher',
+    note: 'Compute + Email',
+    outcome: 'A double-blind matcher for family Secret Santa, pairing gift-givers and emailing the results.',
+  },
+  {
+    title: 'Easter Trivia',
+    note: 'Real-time chat + sockets',
+    outcome:
+      'A pandemic app that put a real-time trivia game inside a video call with family.',
+  },
+  {
+    title: 'TV Exercise Game',
+    note: 'First WebSocket, audio',
+    outcome:
+      'A companion app for watching shows together: spot something on the predetermined list and buzz in to make the other person do an exercise, with rarer events meaning harder tasks.',
+  },
+  {
+    title: 'Roller Derby Practice App',
+    note: 'PWA, text-to-speech',
+    outcome:
+      'An installable, audio-first app that calls out roller derby drills and exercises while you skate them.',
+  },
 ]
 
 export const skillGroups: SkillGroupData[] = [

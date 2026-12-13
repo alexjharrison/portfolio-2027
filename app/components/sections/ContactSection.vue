@@ -13,6 +13,7 @@ const links = [
     href: 'https://github.com/alexjharrison',
     icon: 'i-lucide-github',
     external: true,
+    target: '_blank',
   },
   {
     label: 'LinkedIn',
@@ -20,6 +21,7 @@ const links = [
     href: 'https://linkedin.com/in/alexanderjharrison',
     icon: 'i-lucide-linkedin',
     external: true,
+    target: '_blank',
   },
 ]
 </script>
@@ -36,6 +38,7 @@ const links = [
         :key="link.label"
         :to="link.href"
         :external="link.external"
+        :target="link.target"
         color="neutral"
         variant="outline"
         size="lg"
