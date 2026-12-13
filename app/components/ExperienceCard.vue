@@ -31,7 +31,7 @@ defineProps<{
       </template>
 
       <template #content>
-        <ul class="mt-4 space-y-2 border-t border-muted pt-4">
+        <ul class="mt-6 space-y-2 border-t border-muted pt-4">
           <li v-for="bullet in entry.bullets" :key="bullet" class="flex gap-2 text-sm text-default">
             <span aria-hidden="true" class="text-primary">▹</span>
             <span>{{ bullet }}</span>
