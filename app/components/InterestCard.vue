@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { InterestEntry } from '~/data/portfolio'
+import type { InterestEntry, InterestImage } from '~/data/portfolio'
 
 const props = defineProps<{
   interest: InterestEntry
@@ -13,7 +13,7 @@ const photos = computed(() =>
 const galleryOpen = ref(false)
 const activeIndex = ref(0)
 
-function openGallery(image: InterestEntry['images'][number]) {
+function openGallery(image: InterestImage) {
   const index = photos.value.findIndex((photo) => photo.src === image.src)
   if (index < 0) return
   activeIndex.value = index
@@ -41,7 +41,7 @@ if (import.meta.client) {
 const activePhoto = computed(() => photos.value[activeIndex.value])
 
 // Logo captions: strip the trailing "logo" from alt text (e.g. "LM Studio logo" → "LM Studio").
-function captionFor(image: InterestEntry['images'][number]) {
+function captionFor(image: InterestImage) {
   return image.alt.replace(/\s+logo$/i, '')
 }
 </script>

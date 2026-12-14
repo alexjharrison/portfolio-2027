@@ -25,9 +25,15 @@ export interface ExperimentEntry {
   outcome: string
 }
 
+export interface SkillEntry {
+  name: string
+  /** Path to a logo in public/ (e.g. '/skills/typescript.svg'). */
+  logo: string
+}
+
 export interface SkillGroupData {
   category: string
-  skills: string[]
+  skills: SkillEntry[]
 }
 
 export interface InterestImage {
@@ -143,15 +149,32 @@ export const experiments: ExperimentEntry[] = [
 export const skillGroups: SkillGroupData[] = [
   {
     category: 'Languages & Frameworks',
-    skills: ['TypeScript', 'Vue/Nuxt', 'React', 'Node.js/Express', 'Python', 'C#', 'Laravel'],
+    skills: [
+      { name: 'TypeScript', logo: '/skills/typescript.svg' },
+      { name: 'Vue / Nuxt', logo: '/skills/vuedotjs.svg' },
+      { name: 'React', logo: '/skills/react.svg' },
+      { name: 'Node.js / Express', logo: '/skills/nodedotjs.svg' },
+      { name: 'Python', logo: '/skills/python.svg' },
+      { name: 'C#', logo: '/skills/csharp.svg' },
+      { name: 'Laravel', logo: '/skills/laravel.svg' },
+    ],
   },
   {
     category: 'API & Build',
-    skills: ['GraphQL', 'Vite', 'SCSS'],
+    skills: [
+      { name: 'GraphQL', logo: '/skills/graphql.svg' },
+      { name: 'Vite', logo: '/skills/vite.svg' },
+      { name: 'SCSS', logo: '/skills/sass.svg' },
+    ],
   },
   {
     category: 'Infra & Tools',
-    skills: ['Docker', 'GitHub Actions', 'PostgreSQL', 'SQL Server'],
+    skills: [
+      { name: 'Docker', logo: '/skills/docker.svg' },
+      { name: 'GitHub Actions', logo: '/skills/githubactions.svg' },
+      { name: 'PostgreSQL', logo: '/skills/postgresql.svg' },
+      { name: 'SQL Server', logo: '/skills/microsoftsqlserver.svg' },
+    ],
   },
 ]
 
