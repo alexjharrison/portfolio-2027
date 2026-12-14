@@ -9,6 +9,10 @@ export interface ExperienceEntry {
   /** Optional path to a logo in public/ (e.g. '/logos/cigna.svg'). When absent,
    *  CompanyLogo renders a monogram placeholder instead. */
   logo?: string
+  /** Color scheme in which the logo needs a contrasting background chip:
+   *  'light' = dark chip in light mode (white-on-transparent logos),
+   *  'dark' = light chip in dark mode (dark-blue logos). Omit for no chip. */
+  logoBg?: 'light' | 'dark'
 }
 
 export interface ProjectEntry {
@@ -57,6 +61,8 @@ export interface InterestEntry {
 export const featuredExperience: ExperienceEntry = {
   role: 'Software Developer',
   company: 'Incyte Studios',
+  logo: '/experience/incyte.webp',
+  logoBg: 'light',
   dates: 'Mar 2021 – Sep 2023; Mar 2024 – Sep 2026',
   bullets: [
     'Core developer on Spyglass, a web app that simulates oil-well configurations from component parts, used by sales engineers to spec parts for prospective wells.',
@@ -72,6 +78,8 @@ export const experience: ExperienceEntry[] = [
   {
     role: 'Full Stack Engineer',
     company: 'Cigna Healthcare',
+    logo: '/experience/cigna.svg',
+    logoBg: 'dark',
     dates: 'Sep 2023 – Jan 2024',
     bullets: [
       'Built Cigna’s internal developer portal on Spotify Backstage.',
@@ -82,6 +90,8 @@ export const experience: ExperienceEntry[] = [
   {
     role: 'Web Developer (Junior → Web Developer)',
     company: 'Specified Technologies',
+    logo: '/experience/sti.png',
+    logoBg: 'dark',
     dates: 'Oct 2018 – Mar 2021',
     bullets: [
       'Single-handedly rewrote the public-facing STIFirestop.com site in Nuxt, statically generated across five regions and three languages, pixel-perfect to designer specs.',
@@ -93,10 +103,12 @@ export const experience: ExperienceEntry[] = [
   {
     role: 'QC Technician / Automation Engineering',
     company: 'Ivoclar Vivadent',
+    logo: '/experience/ivoclar.svg',
+    logoBg: 'dark',
     dates: 'May 2012 – May 2018',
     bullets: [
       'Hired as a QC lab technician testing dental ceramics, including zirconia and lithium disilicate used for dental restorations.',
-      'Self-taught C# and VBA to automate repetitive testing and packaging tasks on the QC floor.',
+      'Self-taught C# and VBA to automate repetitive testing and packaging tasks across the QC and manufacturing sections.',
       'Built CLI tools that upload CMM measurement and scale data into the LIMS system, plus a WinForms GUI for reprinting individualized RFID/box labels.',
       'Reverse-engineered the proprietary RFID label code algorithm, replacing vendor software with in-house tooling.',
       'Partnered with the LEAN team to increase material output from 10k/month to 100k/month.',

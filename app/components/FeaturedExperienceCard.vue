@@ -11,7 +11,7 @@ defineProps<{
     <UBadge color="primary" variant="subtle" size="sm" class="mb-4">Featured role</UBadge>
 
     <div class="flex items-center gap-4">
-      <CompanyLogo :company="entry.company" :src="entry.logo" />
+      <CompanyLogo :company="entry.company" :src="entry.logo" :bg-mode="entry.logoBg" />
       <div class="min-w-0 flex-1">
         <h3 class="text-lg font-semibold text-highlighted">{{ entry.role }}</h3>
         <p class="mt-1 text-sm text-muted">
