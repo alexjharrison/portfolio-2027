@@ -90,7 +90,7 @@ export const experience: ExperienceEntry[] = [
   {
     role: 'Web Developer (Junior → Web Developer)',
     company: 'Specified Technologies',
-    logo: '/experience/sti.png',
+    logo: '/experience/sti.svg',
     logoBg: 'dark',
     dates: 'Oct 2018 – Mar 2021',
     bullets: [

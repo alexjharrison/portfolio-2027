@@ -33,12 +33,12 @@ const initials = computed(() =>
     v-if="src"
     :src="src"
     :alt="`${company} logo`"
-    class="size-10 shrink-0 rounded-md object-contain" :class="imgClass"
+    class="h-10 w-20 shrink-0 rounded-md object-contain" :class="imgClass"
   >
   <div
     v-else
     aria-hidden="true"
-    class="flex size-10 shrink-0 items-center justify-center rounded-md border border-muted bg-elevated font-mono text-sm font-semibold text-dimmed"
+    class="flex h-10 w-20 shrink-0 items-center justify-center rounded-md border border-muted bg-elevated font-mono text-sm font-semibold text-dimmed"
   >
     {{ initials }}
   </div>
