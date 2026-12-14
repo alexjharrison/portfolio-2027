@@ -95,6 +95,7 @@ export const experience: ExperienceEntry[] = [
     company: 'Ivoclar Vivadent',
     dates: 'May 2012 – May 2018',
     bullets: [
+      'Hired as a QC lab technician testing dental ceramics, including zirconia and lithium disilicate used for dental restorations.',
       'Self-taught C# and VBA to automate repetitive testing and packaging tasks on the QC floor.',
       'Built CLI tools that upload CMM measurement and scale data into the LIMS system, plus a WinForms GUI for reprinting individualized RFID/box labels.',
       'Reverse-engineered the proprietary RFID label code algorithm, replacing vendor software with in-house tooling.',

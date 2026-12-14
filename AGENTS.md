@@ -46,5 +46,6 @@ Because `nuxt.config.ts` has `devtools: { enabled: true }`, dev mode renders a s
 
 ## Conventions
 
+- **No em dashes in site copy.** Site users must never see `—`. Use commas, colons, parentheses, or restructure the sentence instead. Em dashes are fine in code comments and docs (PLAN.md, AGENTS.md); they're just banned from user-facing text.
 - App code lives under `app/` (currently just `app.vue`; the site is early-stage).
 - Static assets go in `public/`.
