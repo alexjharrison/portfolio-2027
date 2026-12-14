@@ -9,9 +9,9 @@ export interface ExperienceEntry {
   /** Optional path to a logo in public/ (e.g. '/logos/cigna.svg'). When absent,
    *  CompanyLogo renders a monogram placeholder instead. */
   logo?: string
-  /** Color scheme in which the logo needs a contrasting background chip:
-   *  'light' = dark chip in light mode (white-on-transparent logos),
-   *  'dark' = light chip in dark mode (dark-blue logos). Omit for no chip. */
+  /** Artwork tone for the fixed-contrast plate behind the logo:
+   *  'light' = white/light artwork on an off-black plate,
+   *  'dark' = dark artwork on an off-white plate. Omit for no plate. */
   logoBg?: 'light' | 'dark'
 }
 

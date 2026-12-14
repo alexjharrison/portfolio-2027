@@ -58,6 +58,12 @@
   --color-logo-chip-light: color-mix(in oklab, var(--ui-bg-elevated) 86%, black);
   --color-logo-chip-dark: color-mix(in oklab, var(--ui-bg-elevated) 90%, white);
 
+  /* Fixed-contrast logo plates for experience cards: dark artwork always sits
+     on an off-white plate, light artwork on an off-black plate, in BOTH color
+     schemes (unlike the theme-tracking chips above). */
+  --color-logo-plate-off-white: #f4f4f5; /* zinc-100 */
+  --color-logo-plate-off-black: #1c1c1e; /* zinc-900-ish */
+
   /* Spacing scale for section rhythm (multiples of the base unit). */
   --spacing-section-gap: 6rem;   /* vertical gap between sections */
 }

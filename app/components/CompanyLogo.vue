@@ -5,15 +5,16 @@
 const props = defineProps<{
   company: string
   src?: string
-  /** Color scheme in which the logo needs a contrasting background chip. */
+  /** Artwork tone: 'light' = white/light logo on an off-black plate,
+   *  'dark' = dark logo on an off-white plate. Fixed in both color schemes. */
   bgMode?: 'light' | 'dark'
 }>()
 
-// Semantic inverted surface flips with the color scheme, so each mode only
-// gets a chip where its logo would otherwise disappear against the card.
+// Every logo gets a fixed-contrast plate so they read consistently against
+// the card surface in light and dark mode alike.
 const imgClass = computed(() => {
-  if (props.bgMode === 'light') return 'bg-inverted p-1 dark:bg-transparent'
-  if (props.bgMode === 'dark') return 'p-1 bg-transparent dark:bg-inverted'
+  if (props.bgMode === 'light') return 'bg-logo-plate-off-black p-1'
+  if (props.bgMode === 'dark') return 'bg-logo-plate-off-white p-1'
   return ''
 })
 
