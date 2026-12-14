@@ -1,14 +1,5 @@
 <script setup lang="ts">
-const email = 'AlexJHarrison@gmail.com'
-
 const links = [
-  {
-    label: 'Email',
-    value: email,
-    href: `mailto:${email}`,
-    icon: 'i-lucide-mail',
-    external: false,
-  },
   {
     label: 'GitHub',
     value: 'github.com/alexjharrison',
@@ -27,23 +18,6 @@ const links = [
   },
 ]
 
-const copied = ref(false)
-let copyTimer: ReturnType<typeof setTimeout> | undefined
-
-async function copyEmail() {
-  try {
-    await navigator.clipboard.writeText(email)
-    copied.value = true
-    clearTimeout(copyTimer)
-    copyTimer = setTimeout(() => { copied.value = false }, 2000)
-  } catch {
-    // Clipboard blocked (insecure context / denied permission): the mailto link
-    // on the same row still works, so nothing else to do.
-  }
-}
-
-onUnmounted(() => clearTimeout(copyTimer))
-
 const year = new Date().getFullYear()
 </script>
 
@@ -61,8 +35,8 @@ const year = new Date().getFullYear()
           Let's build something.
         </h3>
         <p class="mt-2 max-w-prose text-base text-muted">
-          Open to full stack roles and interesting side projects — email is the
-          fastest way to reach me, and I usually reply within a day.
+          Open to full stack roles and interesting side projects. Reach out on
+          LinkedIn, or grab my résumé for contact details.
         </p>
 
         <!-- Link rows: pastel hover wash (hover-pastel tokens), icon nudges on hover -->
@@ -93,23 +67,9 @@ const year = new Date().getFullYear()
             </a>
           </li>
 
-          <!-- Copy-to-clipboard row for the email address -->
-          <li>
-            <button
-              type="button"
-              class="-mx-3 flex w-[calc(100%+1.5rem)] items-center gap-4 rounded-lg px-3 py-2 text-left transition-colors hover:bg-hover-pastel-light dark:hover:bg-hover-pastel-dark"
-              @click="copyEmail"
-            >
-              <UIcon name="i-lucide-copy" class="size-4 shrink-0 text-muted" />
-              <span class="text-sm text-muted">
-                {{ copied ? 'Copied to clipboard' : 'Copy email address' }}
-              </span>
-              <UIcon v-if="copied" name="i-lucide-check" class="size-4 shrink-0 text-primary" />
-            </button>
-          </li>
         </ul>
 
-        <div class="mt-6 flex flex-wrap items-center gap-3">
+        <div class="mt-8 flex flex-wrap items-center gap-3">
           <UButton
             href="/resume.pdf"
             target="_blank"
