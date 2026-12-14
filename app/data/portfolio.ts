@@ -19,6 +19,8 @@ export interface ProjectEntry {
   title: string
   blurb: string
   tech: string[]
+  /** Screenshot path under public/, if one exists. */
+  image?: string
 }
 
 export interface ExperimentEntry {
@@ -122,12 +124,14 @@ export const projects: ProjectEntry[] = [
     blurb:
       'A Slack bot for my local roller derby team that lists upcoming events, lets players RSVP, and posts notifications when new events are added. An admin-only section manages the event roster, with the UI built in Slack\'s "Blocks" layout engine.',
     tech: ['TypeScript', 'Bolt-JS', 'Express (Netlify function)', 'Supabase', 'Slack Blocks'],
+    image: '/projects/eventbot.png',
   },
   {
     title: 'Rolling Woods POA Site',
     blurb:
       'A statically generated Astro site for the Rolling Woods Property Owners Association, with Decap CMS so admins can update content without touching code. Every CMS change is saved as a repo commit that regenerates and redeploys the site.',
     tech: ['Astro', 'Decap CMS', 'Git-based deploys'],
+    image: '/projects/rwpoa.png',
   },
 ]
 
