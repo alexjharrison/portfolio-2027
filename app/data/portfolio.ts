@@ -219,10 +219,11 @@ export const interests: InterestEntry[] = [
     blurb:
       'Privacy keeps me away from cloud chatbots, so I run open-weight models on my own machine instead, including one that helps me work through this very job search.',
     images: [
-      { src: '/interests/lmstudio.svg', alt: 'LM Studio logo', url: 'https://lmstudio.ai/' },
+      { src: '/interests/llama-cpp.svg', alt: 'Llama.cpp logo', url: 'https://llama.app/' },
       { src: '/interests/qwen.svg', alt: 'Qwen logo', url: 'https://chat.qwen.ai/' },
       { src: '/interests/gemma.svg', alt: 'Gemma logo', url: 'https://ai.google.dev/gemma' },
       { src: '/interests/muse.svg', alt: 'Muse logo', url: 'https://ai.meta.com/muse/' },
+      { src: '/interests/lmstudio.svg', alt: 'LM Studio logo', url: 'https://lmstudio.ai/' },
     ],
   },
   {
