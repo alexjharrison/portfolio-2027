@@ -66,11 +66,22 @@ function captionFor(image: InterestImage) {
           >
         </button>
         <figure v-else class="flex flex-col items-center gap-1">
-          <img
-            :src="image.src"
-            :alt="image.alt"
-            class="h-16 w-auto rounded-md border border-muted bg-logo-chip-light dark:bg-logo-chip-dark p-2.5"
+          <component
+            :is="image.url ? 'a' : 'div'"
+            :href="image.url"
+            :target="image.url ? '_blank' : undefined"
+            :rel="image.url ? 'noopener noreferrer' : undefined"
+            :class="[
+              'h-16 w-auto rounded-md border border-muted bg-logo-chip-light dark:bg-logo-chip-dark p-2.5',
+              image.url ? 'cursor-pointer transition hover:border-primary' : '',
+            ]"
           >
+            <img
+              :src="image.src"
+              :alt="image.alt"
+              class="h-full w-auto"
+            >
+          </component>
           <figcaption class="text-xs text-muted">{{ captionFor(image) }}</figcaption>
         </figure>
       </template>

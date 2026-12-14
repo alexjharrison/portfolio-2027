@@ -29,6 +29,8 @@ export interface SkillEntry {
   name: string
   /** Path to a logo in public/ (e.g. '/skills/typescript.svg'). */
   logo: string
+  /** Optional external URL the logo links to (opens in a new tab). */
+  url?: string
 }
 
 export interface SkillGroupData {
@@ -41,6 +43,8 @@ export interface InterestImage {
   alt: string
   /** 'logo' renders as a small chip; 'photo' gets a larger frame. Defaults to 'logo'. */
   variant?: 'logo' | 'photo'
+  /** Optional external URL the logo links to (opens in a new tab). */
+  url?: string
 }
 
 export interface InterestEntry {
@@ -148,32 +152,33 @@ export const experiments: ExperimentEntry[] = [
 
 export const skillGroups: SkillGroupData[] = [
   {
-    category: 'Languages & Frameworks',
+    category: 'Frontend',
     skills: [
-      { name: 'TypeScript', logo: '/skills/typescript.svg' },
-      { name: 'Vue / Nuxt', logo: '/skills/vuedotjs.svg' },
-      { name: 'React', logo: '/skills/react.svg' },
-      { name: 'Node.js / Express', logo: '/skills/nodedotjs.svg' },
-      { name: 'Python', logo: '/skills/python.svg' },
-      { name: 'C#', logo: '/skills/csharp.svg' },
-      { name: 'Laravel', logo: '/skills/laravel.svg' },
+      { name: 'Vue/Nuxt', logo: '/skills/vuedotjs.svg', url: 'https://vuejs.org/' },
+      { name: 'React', logo: '/skills/react.svg', url: 'https://react.dev/' },
+      { name: 'TypeScript', logo: '/skills/typescript.svg', url: 'https://www.typescriptlang.org/' },
+      { name: 'Vite', logo: '/skills/vite.svg', url: 'https://vite.dev/' },
+      { name: 'SCSS', logo: '/skills/sass.svg', url: 'https://sass-lang.com/' },
     ],
   },
   {
-    category: 'API & Build',
+    category: 'Backend & APIs',
     skills: [
-      { name: 'GraphQL', logo: '/skills/graphql.svg' },
-      { name: 'Vite', logo: '/skills/vite.svg' },
-      { name: 'SCSS', logo: '/skills/sass.svg' },
+      { name: 'Node.js/Express', logo: '/skills/nodedotjs.svg', url: 'https://nodejs.org/' },
+      { name: 'GraphQL', logo: '/skills/graphql.svg', url: 'https://graphql.org/' },
+      { name: 'Python', logo: '/skills/python.svg', url: 'https://www.python.org/' },
+      { name: 'C#', logo: '/skills/csharp.svg', url: 'https://learn.microsoft.com/en-us/dotnet/csharp/' },
+      { name: 'Laravel', logo: '/skills/laravel.svg', url: 'https://laravel.com/' },
     ],
   },
   {
-    category: 'Infra & Tools',
+    category: 'Data, Infra & AI',
     skills: [
-      { name: 'Docker', logo: '/skills/docker.svg' },
-      { name: 'GitHub Actions', logo: '/skills/githubactions.svg' },
-      { name: 'PostgreSQL', logo: '/skills/postgresql.svg' },
-      { name: 'SQL Server', logo: '/skills/microsoftsqlserver.svg' },
+      { name: 'Docker', logo: '/skills/docker.svg', url: 'https://www.docker.com/' },
+      { name: 'Claude', logo: '/skills/claude.svg', url: 'https://claude.com/' },
+      { name: 'GitHub Actions', logo: '/skills/githubactions.svg', url: 'https://github.com/features/actions' },
+      { name: 'PostgreSQL', logo: '/skills/postgresql.svg', url: 'https://www.postgresql.org/' },
+      { name: 'SQL Server', logo: '/skills/microsoftsqlserver.svg', url: 'https://www.microsoft.com/en-us/sql-server' },
     ],
   },
 ]
@@ -185,9 +190,11 @@ export const interests: InterestEntry[] = [
     blurb:
       'An UnRAID NAS running Pi-Hole for whole-home ad blocking, Docker-hosted apps on the local network, and synced offsite backup in a second build. Plus a cloud VPS with Caddy & Docker for public proof-of-concept apps.',
     images: [
-      { src: '/interests/unraid.svg', alt: 'UnRAID logo' },
-      { src: '/interests/pihole.svg', alt: 'Pi-hole logo' },
-      { src: '/interests/docker.svg', alt: 'Docker logo' },
+      { src: '/interests/unraid.svg', alt: 'UnRAID logo', url: 'https://unraid.net/' },
+      { src: '/interests/docker.svg', alt: 'Docker logo', url: 'https://www.docker.com/' },
+      { src: '/interests/pihole.svg', alt: 'Pi-hole logo', url: 'https://pi-hole.net/' },
+      { src: '/interests/nextcloud.svg', alt: 'Nextcloud logo', url: 'https://nextcloud.com/' },
+      { src: '/interests/immich.svg', alt: 'Immich logo', url: 'https://immich.app/' },
     ],
   },
   {
@@ -195,9 +202,10 @@ export const interests: InterestEntry[] = [
     blurb:
       'Privacy keeps me away from cloud chatbots, so I run open-weight models on my own machine instead, including one that helps me work through this very job search.',
     images: [
-      { src: '/interests/lmstudio.svg', alt: 'LM Studio logo' },
-      { src: '/interests/qwen.svg', alt: 'Qwen logo' },
-      { src: '/interests/gemma.svg', alt: 'Gemma logo' },
+      { src: '/interests/lmstudio.svg', alt: 'LM Studio logo', url: 'https://lmstudio.ai/' },
+      { src: '/interests/qwen.svg', alt: 'Qwen logo', url: 'https://chat.qwen.ai/' },
+      { src: '/interests/gemma.svg', alt: 'Gemma logo', url: 'https://ai.google.dev/gemma' },
+      { src: '/interests/muse.svg', alt: 'Muse logo', url: 'https://ai.meta.com/muse/' },
     ],
   },
   {
@@ -215,9 +223,9 @@ export const interests: InterestEntry[] = [
     blurb:
       'Puzzle solving at its best: I love hunting down the most elegant solution instead of a brute-force one, and the learning paths never run out. A jack of all trades with deep expertise in a few fields.',
     images: [
-      { src: '/interests/advent-of-code.svg', alt: 'Advent of Code logo' },
-      { src: '/interests/leetcode.svg', alt: 'LeetCode logo' },
-      { src: '/interests/codingame.svg', alt: 'CodinGame logo' },
+      { src: '/interests/advent-of-code.svg', alt: 'Advent of Code logo', url: 'https://adventofcode.com/' },
+      { src: '/interests/leetcode.svg', alt: 'LeetCode logo', url: 'https://leetcode.com/' },
+      { src: '/interests/codingame.svg', alt: 'CodinGame logo', url: 'https://www.codingame.com/' },
     ],
   },
 ]

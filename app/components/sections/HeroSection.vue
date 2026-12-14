@@ -15,14 +15,17 @@
       solving problems with code and tooling, from rough idea to shipped
       solution.
     </p>
-    <div class="mt-6 flex flex-wrap gap-3">
-      <UButton to="#experience" color="primary" size="lg">View Work</UButton>
-      <UButton
-        to="#contact"
-        color="neutral"
-        variant="outline"
-        size="lg"
-      >Get in Touch</UButton>
+    <div class="hero-cta-row mt-6">
+      <a href="#experience" class="cta-terminal">
+        <span class="cta-terminal-prompt">$</span>
+        <span>view-work --to=experience</span>
+        <span class="cta-terminal-cursor" aria-hidden="true" />
+      </a>
+      <a href="#contact" class="cta-terminal">
+        <span class="cta-terminal-prompt">$</span>
+        <span>get-in-touch</span>
+        <span class="cta-terminal-cursor" aria-hidden="true" />
+      </a>
     </div>
       </div>
       <HeroArt class="hidden md:block" />
