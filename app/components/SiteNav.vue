@@ -29,8 +29,8 @@ const links = [
           </a>
         </li>
       </ul>
-      <!-- Color mode toggle: defaults to the system/browser preference until
-           the user explicitly picks light or dark. -->
+      <!-- Color mode toggle: new visitors land on dark (see colorMode.preference
+           in nuxt.config.ts); an explicit toggle is saved and respected. -->
       <UColorModeButton class="ml-auto shrink-0" />
     </div>
   </nav>

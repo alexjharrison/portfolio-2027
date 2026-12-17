@@ -177,7 +177,7 @@ Established in Phase 2. **Canonical reference — every later phase must adhere 
 - `ui.colors.primary: 'emerald'` — brand accent for CTAs, links, active states (light #10b981 / dark #34d399).
 - `ui.colors.neutral: 'zinc'` — text, borders, backgrounds, chrome.
 - Other semantic colors (success/info/warning/error/secondary) keep Nuxt UI defaults.
-- No dark-mode toggle; Nuxt UI follows the system color scheme automatically.
+- Color mode: new visitors default to **dark** (`colorMode.preference: 'dark'` in `nuxt.config.ts`, via `@nuxtjs/color-mode`). The SiteNav `UColorModeButton` toggles light/dark; an explicit toggle is saved (localStorage) and always wins over the default. Do not change this without updating the comment in `SiteNav.vue`.
 
 ### Design tokens (`main.css`)
 
